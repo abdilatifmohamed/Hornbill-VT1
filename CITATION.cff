@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Hornbill VT-1: quad-plane VTOL survey UAV concept"
+abstract: "Conceptual design of a 7 kg VTOL mapping drone: Python sizing, mission and 6-DOF hover simulation validated against propeller test data, FreeCAD model and Blender flight animation."
+authors:
+  - family-names: "Mohamed"
+    given-names: "Abdilatif Mohamednor"
+version: "2.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/abdilatifmohamed/Hornbill-VT1"
+keywords: ["UAV","VTOL","quadplane","aircraft design","flight simulation","FreeCAD","Blender"]
