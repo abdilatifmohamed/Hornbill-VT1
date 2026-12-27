@@ -45,7 +45,7 @@ control in side gusts above about 9 m/s. Don't hover in side gusts above 8 m/s.
 ## Compare with the simulation
 Log hover current, cruise current at 20 m/s, transition time and battery use per
 minute. If cruise power is well above 264 W, the drag is higher than I assumed. Lower
-`ld` in `hornbill/config.py` and run `python -m hornbill` again for the real endurance.
+`ld_cruise` in `hornbill/config.py` and run `python -m hornbill` again for the real endurance.
 
 ## What the analysis doesn't cover
 - The mission model has no wind. The hover model has no detailed rotor aerodynamics
