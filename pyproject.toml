@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hornbill"
+version = "2.0.0"
+description = "Conceptual design and flight analysis of the Hornbill VT-1 quad-plane VTOL survey UAV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abdilatif Mohamednor Mohamed" }]
+dependencies = ["matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+hornbill = "hornbill.__main__:main"
+
+[tool.setuptools]
+packages = ["hornbill"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

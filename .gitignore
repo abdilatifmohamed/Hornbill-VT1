@@ -1,0 +1,13 @@
+# generated intermediates (rebuild with the commands in README.md)
+build/
+# CC0 textures and sky, downloaded by blender/animate.py on first run
+blender/assets/
+# render scratch
+render/test_*.png
+render/frames/
+# Python and FreeCAD caches
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.FCBak
+*.blend1

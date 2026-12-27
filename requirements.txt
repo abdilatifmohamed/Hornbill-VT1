@@ -1,0 +1,6 @@
+# analysis (python -m hornbill) and tests
+matplotlib>=3.7
+pytest>=7
+# CAD and animation are separate programs (not pip packages):
+#   FreeCAD 1.0 or newer  -> cad/build_freecad.py
+#   Blender 4.2 or newer  -> blender/animate.py
