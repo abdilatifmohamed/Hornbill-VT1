@@ -1,5 +1,7 @@
 # Hornbill VT-1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677282.svg)](https://doi.org/10.5281/zenodo.25677282)
+
 A 7 kg VTOL mapping drone I designed as a concept. It takes off like a quadcopter,
 then flies on its wing with a pusher prop. Everything comes from one Python package:
 the sizing, the stability checks, the mission and the hover simulation. The CAD model
